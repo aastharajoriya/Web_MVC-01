@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        .container {
+            /* Sets the width of the box */
+            max-width: 800px;
+
+            /* 0 for top/bottom, auto for left/right (this centers it) */
+            margin: 0 auto;
+
+            /* Optional: adds some padding so text doesn't touch the edges */
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Hello Guys...</h1>
+    <p th:text="${msg1}"></p>
+    <p th:text="${msg2}"></p>
+    <p th:text="${date}"></p>
+</div>
+</body>
+</html>
